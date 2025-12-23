@@ -1,2 +1,2 @@
 # my-first-project
-my first github project
+this respository is created to learn github basics.
